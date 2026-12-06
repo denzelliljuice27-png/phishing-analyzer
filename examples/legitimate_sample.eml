@@ -1,0 +1,11 @@
+From: "FNB" <noreply@fnb.co.za>
+To: me@example.org
+Subject: Your monthly statement is ready
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+Content-Type: text/html; charset=utf-8
+MIME-Version: 1.0
+
+<html><body>
+<p>Hello, your statement for last month is now available.</p>
+<a href="https://www.fnb.co.za/statements">www.fnb.co.za/statements</a>
+</body></html>

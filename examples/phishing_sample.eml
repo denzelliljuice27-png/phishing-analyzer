@@ -1,0 +1,11 @@
+From: "PayPal Security" <support@paypa1-secure-login.xyz>
+Reply-To: helpdesk@random-mailer.top
+Subject: URGENT: Verify your account immediately
+Authentication-Results: mx.example.com; spf=fail; dkim=none; dmarc=fail
+Content-Type: text/html; charset=utf-8
+MIME-Version: 1.0
+
+<html><body>
+<p>Unusual activity detected. Your account will be suspended. Act now!</p>
+<a href="http://paypa1-secure-login.xyz/verify?id=123">www.paypal.com/verify</a>
+</body></html>
