@@ -6,9 +6,7 @@ A Streamlit app that statically analyzes `.eml` files and single links, scores t
 
 **Live demo:** https://phishing-analyzer-h8lyfb7grlvbaagkbrvj8n.streamlit.app/
 
-**Code:** this repository
 
-![screenshot](docs/image2.PNG)
 ![screenshot](docs/image1.PNG)
 
 ## Try it in 30 seconds
