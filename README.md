@@ -7,8 +7,8 @@ A Streamlit app that statically analyzes `.eml` files and single links, scores t
 **Live demo:** https://YOUR-APP-NAME.streamlit.app  
 **Code:** this repository
 
-![screenshot](docs/image 2.PNG)
-![screenshot](docs/image 1.PNG)
+![screenshot](docs/image2.PNG)
+![screenshot](docs/image1.PNG)
 
 ## Try it in 30 seconds
 
