@@ -4,7 +4,7 @@
 
 A Streamlit app that statically analyzes `.eml` files and single links, scores them 0-100, and explains **why** in plain English. Links are never opened or visited, and uploaded emails are processed in memory and not stored.
 
-**Live demo:** ![(https://phishing-analyzer-h8lyfb7grlvbaagkbrvj8n.streamlit.app/](https://phishing-analyzer-h8lyfb7grlvbaagkbrvj8n.streamlit.app/)  
+**Live demo:** https://phishing-analyzer-h8lyfb7grlvbaagkbrvj8n.streamlit.app/
 **Code:** this repository
 
 ![screenshot](docs/image2.PNG)
